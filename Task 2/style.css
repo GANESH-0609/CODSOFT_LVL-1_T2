@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+
+.hero {
+    display: flex;
+    min-height: 90vh;
+    padding: 60px;
+    align-items: center;
+    justify-content: space-between;
+    background: radial-gradient(circle at top, #1e3a8a, #020617);
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+}
+
+.hero-text p {
+    margin: 20px 0;
+    color: #cbd5f5;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: #38bdf8;
+    color: #020617;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+
+.glass-card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(56,189,248,0.3);
+}
+
+
+.features {
+    padding: 80px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #020617;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+
+.services {
+    padding: 80px;
+    background: #020617;
+    text-align: center;
+}
+
+.service-row {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.service-box {
+    padding: 20px 30px;
+    border: 1px solid #38bdf8;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    background: #38bdf8;
+    color: #020617;
+}
+
+
+.contact {
+    padding: 70px;
+    text-align: center;
+    background: linear-gradient(to right, #38bdf8, #0ea5e9);
+    color: #020617;
+}
+
+.btn.dark {
+    background: #020617;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
